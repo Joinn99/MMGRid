@@ -6,7 +6,7 @@
 
 <a href="https://huggingface.co/MMGRid/MMGRid"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Checkpoint-yellow"></a>
 
-**MMGRid** is the official implementation of the paper *"MMGRid: Navigating Temporal-aware and Cross-domain Generative Recommendation via Model Merging"*. This framework provides a structured contextual grid of Generative Recommendation (GR) checkpoints for studying model merging across temporal evolution and domain diversity.
+**MMGRid** is the official implementation of the paper *"Incoporating Model Merging for Navigating Temporal-aware and Cross-domain Generative Recommendation"*. This framework provides a structured contextual grid of Generative Recommendation (GR) checkpoints for studying model merging across temporal evolution and domain diversity.
 
 ## 🌟 Overview
 
